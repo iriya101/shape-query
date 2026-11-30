@@ -1,0 +1,237 @@
+{
+  "device": "cpu",
+  "pytorch": "2.8.0+cpu",
+  "seed": 42,
+  "scenes": {
+    "train": 2400,
+    "validation": 400,
+    "test": 800
+  },
+  "epochs": 8,
+  "batch_size": 128,
+  "learning_rate": 0.003,
+  "models": {
+    "image+question": {
+      "parameters": 24534,
+      "best_epoch": 7,
+      "test": {
+        "question_accuracy": 0.9468749761581421,
+        "both_questions_correct": 0.8974999785423279
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.5422870890299478,
+          "validation": {
+            "question_accuracy": 0.5425000190734863,
+            "both_questions_correct": 0.20000000298023224
+          }
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.9299039713541667,
+          "validation": {
+            "question_accuracy": 0.7037500143051147,
+            "both_questions_correct": 0.4724999964237213
+          }
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5989820353190104,
+          "validation": {
+            "question_accuracy": 0.8462499976158142,
+            "both_questions_correct": 0.7200000286102295
+          }
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.36757118225097657,
+          "validation": {
+            "question_accuracy": 0.8899999856948853,
+            "both_questions_correct": 0.8050000071525574
+          }
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.27506441752115884,
+          "validation": {
+            "question_accuracy": 0.9037500023841858,
+            "both_questions_correct": 0.8299999833106995
+          }
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.2038998285929362,
+          "validation": {
+            "question_accuracy": 0.9200000166893005,
+            "both_questions_correct": 0.8550000190734863
+          }
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.17195950826009115,
+          "validation": {
+            "question_accuracy": 0.9449999928474426,
+            "both_questions_correct": 0.9024999737739563
+          }
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.17272862752278645,
+          "validation": {
+            "question_accuracy": 0.9437500238418579,
+            "both_questions_correct": 0.8949999809265137
+          }
+        }
+      ]
+    },
+    "image-only": {
+      "parameters": 19254,
+      "best_epoch": 6,
+      "test": {
+        "question_accuracy": 0.5,
+        "both_questions_correct": 0.0
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.575516357421875,
+          "validation": {
+            "question_accuracy": 0.41624999046325684,
+            "both_questions_correct": 0.0
+          }
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.2255650838216146,
+          "validation": {
+            "question_accuracy": 0.4724999964237213,
+            "both_questions_correct": 0.0
+          }
+        },
+        {
+          "epoch": 3,
+          "train_loss": 1.0632883707682292,
+          "validation": {
+            "question_accuracy": 0.48875001072883606,
+            "both_questions_correct": 0.0
+          }
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.9870957438151041,
+          "validation": {
+            "question_accuracy": 0.4962500035762787,
+            "both_questions_correct": 0.0
+          }
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.9653763834635417,
+          "validation": {
+            "question_accuracy": 0.48625001311302185,
+            "both_questions_correct": 0.0
+          }
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.9219549560546875,
+          "validation": {
+            "question_accuracy": 0.5,
+            "both_questions_correct": 0.0
+          }
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.8792707316080729,
+          "validation": {
+            "question_accuracy": 0.5,
+            "both_questions_correct": 0.0
+          }
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.8549842325846354,
+          "validation": {
+            "question_accuracy": 0.5,
+            "both_questions_correct": 0.0
+          }
+        }
+      ]
+    },
+    "question-only": {
+      "parameters": 870,
+      "best_epoch": 2,
+      "test": {
+        "question_accuracy": 0.1599999964237213,
+        "both_questions_correct": 0.03125
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.7979182942708334,
+          "validation": {
+            "question_accuracy": 0.14124999940395355,
+            "both_questions_correct": 0.0
+          }
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.7935658772786458,
+          "validation": {
+            "question_accuracy": 0.17499999701976776,
+            "both_questions_correct": 0.027499999850988388
+          }
+        },
+        {
+          "epoch": 3,
+          "train_loss": 1.7928806559244792,
+          "validation": {
+            "question_accuracy": 0.16249999403953552,
+            "both_questions_correct": 0.03750000149011612
+          }
+        },
+        {
+          "epoch": 4,
+          "train_loss": 1.792855224609375,
+          "validation": {
+            "question_accuracy": 0.16875000298023224,
+            "both_questions_correct": 0.042500000447034836
+          }
+        },
+        {
+          "epoch": 5,
+          "train_loss": 1.7930240885416666,
+          "validation": {
+            "question_accuracy": 0.1599999964237213,
+            "both_questions_correct": 0.03999999910593033
+          }
+        },
+        {
+          "epoch": 6,
+          "train_loss": 1.7926800537109375,
+          "validation": {
+            "question_accuracy": 0.1550000011920929,
+            "both_questions_correct": 0.012500000186264515
+          }
+        },
+        {
+          "epoch": 7,
+          "train_loss": 1.7936130777994792,
+          "validation": {
+            "question_accuracy": 0.16124999523162842,
+            "both_questions_correct": 0.017500000074505806
+          }
+        },
+        {
+          "epoch": 8,
+          "train_loss": 1.7924232991536457,
+          "validation": {
+            "question_accuracy": 0.1525000035762787,
+            "both_questions_correct": 0.02500000037252903
+          }
+        }
+      ]
+    }
+  }
+}
